@@ -299,29 +299,6 @@
       "year": 2023
     },
     {
-      "km": 37000,
-      "body": "SUV",
-      "trans": "Automatic",
-      "price": 50000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Electric",
-      "title": "Volkswagen ID.4 Cross Pure +",
-      "images": [
-        "/uploads/whatsapp-image-2026-10-24-at-18.35.52-6-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.35.52.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.35.52-8-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.35.52-3-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.35.52-4-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.35.52-2-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.35.52-1-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.35.52-5-.jpeg"
-      ],
-      "id": "3659",
-      "year": 2022
-    },
-    {
       "km": 62541,
       "body": "SUV",
       "trans": "Automatic",
@@ -1611,26 +1588,6 @@
       ],
       "id": "JUN2",
       "year": 2024
-    },
-    {
-      "km": 0,
-      "body": "Motorcycle",
-      "trans": "Manual",
-      "price": 26500,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Yamaha Raptor 700RA",
-      "images": [
-        "/uploads/whatsapp-image-2026-08-17-at-23.46.44-5-.jpeg",
-        "/uploads/whatsapp-image-2026-08-17-at-23.46.44.jpeg",
-        "/uploads/whatsapp-image-2026-08-17-at-23.46.44-2-.jpeg",
-        "/uploads/whatsapp-image-2026-08-17-at-23.46.44-3-.jpeg",
-        "/uploads/whatsapp-image-2026-08-17-at-23.46.44-1-.jpeg"
-      ],
-      "id": "f4",
-      "year": 2022
     },
     {
       "km": 0,
