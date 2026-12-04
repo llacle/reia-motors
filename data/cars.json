@@ -1679,6 +1679,52 @@
       ],
       "id": "0002",
       "year": 2026
+    },
+    {
+      "km": 46000,
+      "body": "Sedan",
+      "trans": "Automatic",
+      "price": 25000,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Hyundai Elantra",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-04-at-11.12.50-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.12.50-5-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.12.50-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.12.50-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.12.50-8-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.12.50-3-.jpeg"
+      ],
+      "id": "7339",
+      "year": 2019
+    },
+    {
+      "km": 106000,
+      "body": "SUV",
+      "trans": "Automatic",
+      "price": 10000,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Kia Sorento",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-5-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-8-.jpeg",
+        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-3-.jpeg"
+      ],
+      "id": "1624",
+      "year": 2012
     }
   ]
 }
