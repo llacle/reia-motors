@@ -139,6 +139,29 @@
       "year": 2021
     },
     {
+      "km": 47000,
+      "body": "SUV",
+      "trans": "Automatic",
+      "price": 60000,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Volkswagen ID.4 Crozz Pure",
+      "images": [
+        "/uploads/whatsapp-image-2026-10-12-at-21.55.14.jpeg",
+        "/uploads/whatsapp-image-2026-10-12-at-21.55.15.jpeg",
+        "/uploads/whatsapp-image-2026-10-12-at-21.55.16-1-.jpeg",
+        "/uploads/whatsapp-image-2026-10-12-at-21.55.15-3-.jpeg",
+        "/uploads/whatsapp-image-2026-10-12-at-21.55.16.jpeg",
+        "/uploads/whatsapp-image-2026-10-12-at-21.55.15-1-.jpeg",
+        "/uploads/whatsapp-image-2026-10-12-at-21.55.15-4-.jpeg",
+        "/uploads/whatsapp-image-2026-10-12-at-21.55.15-2-.jpeg"
+      ],
+      "id": "6229",
+      "year": 2025
+    },
+    {
       "km": 4000,
       "body": "SUV",
       "trans": "Automatic",
@@ -526,6 +549,29 @@
       ],
       "id": "le1",
       "year": 2010
+    },
+    {
+      "km": 150000,
+      "body": "Hatchback",
+      "trans": "Automatic",
+      "price": 16500,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Nissan Juke",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-06-at-12.32.14.jpeg",
+        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-5-.jpeg",
+        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-8-.jpeg",
+        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-3-.jpeg"
+      ],
+      "id": "Nis3",
+      "year": 2013
     },
     {
       "km": 150000,
@@ -1656,52 +1702,6 @@
       ],
       "id": "0002",
       "year": 2026
-    },
-    {
-      "km": 150000,
-      "body": "Hatchback",
-      "trans": "Automatic",
-      "price": 16500,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Nissan Juke",
-      "images": [
-        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-2-.jpeg",
-        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-1-.jpeg",
-        "/uploads/whatsapp-image-2026-12-06-at-12.32.14.jpeg",
-        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-4-.jpeg",
-        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-5-.jpeg",
-        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-7-.jpeg",
-        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-8-.jpeg",
-        "/uploads/whatsapp-image-2026-12-06-at-12.32.14-3-.jpeg"
-      ],
-      "id": "Nis3",
-      "year": 2013
-    },
-    {
-      "km": 47000,
-      "body": "SUV",
-      "trans": "Automatic",
-      "price": 60000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Volkswagen ID.4 Crozz Pure",
-      "images": [
-        "/uploads/whatsapp-image-2026-10-12-at-21.55.14.jpeg",
-        "/uploads/whatsapp-image-2026-10-12-at-21.55.15.jpeg",
-        "/uploads/whatsapp-image-2026-10-12-at-21.55.16-1-.jpeg",
-        "/uploads/whatsapp-image-2026-10-12-at-21.55.15-3-.jpeg",
-        "/uploads/whatsapp-image-2026-10-12-at-21.55.16.jpeg",
-        "/uploads/whatsapp-image-2026-10-12-at-21.55.15-1-.jpeg",
-        "/uploads/whatsapp-image-2026-10-12-at-21.55.15-4-.jpeg",
-        "/uploads/whatsapp-image-2026-10-12-at-21.55.15-2-.jpeg"
-      ],
-      "id": "6229",
-      "year": 2025
     }
   ]
 }
