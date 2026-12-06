@@ -734,29 +734,6 @@
       "year": 2019
     },
     {
-      "km": 116971,
-      "body": "Sedan",
-      "trans": "Automatic",
-      "price": 26500,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Nissan Altima",
-      "images": [
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.43.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.43-3-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.43-6-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.43-8-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.43-5-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.43-4-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.43-1-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.43-2-.jpeg"
-      ],
-      "id": "4371",
-      "year": 2017
-    },
-    {
       "km": 69000,
       "body": "Sedan",
       "trans": "Automatic",
@@ -914,29 +891,6 @@
       ],
       "id": "N7",
       "year": 2016
-    },
-    {
-      "km": 140000,
-      "body": "Sedan",
-      "trans": "Automatic",
-      "price": 20000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Nissan Altima",
-      "images": [
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.29-4-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.29.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.29-5-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.58.49.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.58.49-1-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.29-8-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.29-6-.jpeg",
-        "/uploads/whatsapp-image-2026-09-13-at-23.28.29-7-.jpeg"
-      ],
-      "id": "1437",
-      "year": 2015
     },
     {
       "km": 90000,
