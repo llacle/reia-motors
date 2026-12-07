@@ -598,29 +598,6 @@
     },
     {
       "km": 106000,
-      "body": "SUV",
-      "trans": "Automatic",
-      "price": 10000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Kia Sorento",
-      "images": [
-        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-1-.jpeg",
-        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-2-.jpeg",
-        "/uploads/whatsapp-image-2026-12-04-at-11.13.14.jpeg",
-        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-4-.jpeg",
-        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-5-.jpeg",
-        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-7-.jpeg",
-        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-8-.jpeg",
-        "/uploads/whatsapp-image-2026-12-04-at-11.13.14-3-.jpeg"
-      ],
-      "id": "1624",
-      "year": 2012
-    },
-    {
-      "km": 106000,
       "body": "Sedan",
       "trans": "Automatic",
       "price": 60000,
