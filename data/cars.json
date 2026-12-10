@@ -1679,6 +1679,52 @@
       ],
       "id": "0002",
       "year": 2026
+    },
+    {
+      "km": 105000,
+      "body": "Sedan",
+      "trans": "Automatic",
+      "price": 32500,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Toyota 86 Coupe 2.0",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-10-at-12.02.47-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.02.47-3-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.02.47-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.02.47-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.02.47-8-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.02.47-5-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.02.47.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.02.47-6-.jpeg"
+      ],
+      "id": "3477",
+      "year": 2012
+    },
+    {
+      "km": 170000,
+      "body": "Sedan",
+      "trans": "Automatic",
+      "price": 27500,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "B.M.W",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-10-at-12.38.29-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.38.29-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.38.28-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.38.28.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.38.29-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.38.29-3-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.38.28-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-10-at-12.38.28-3-.jpeg"
+      ],
+      "id": "3164",
+      "year": 2009
     }
   ]
 }
