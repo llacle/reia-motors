@@ -1725,6 +1725,29 @@
       ],
       "id": "0002",
       "year": 2026
+    },
+    {
+      "km": 157000,
+      "body": "SUV",
+      "trans": "Automatic",
+      "price": 37500,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Toyota Rav4 XLE Hybrid",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-11-at-14.49.06-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-11-at-14.49.06-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-11-at-14.49.06.jpeg",
+        "/uploads/whatsapp-image-2026-12-11-at-14.49.06-3-.jpeg",
+        "/uploads/whatsapp-image-2026-12-11-at-14.49.06-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-11-at-14.49.06-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-11-at-14.49.06-8-.jpeg",
+        "/uploads/whatsapp-image-2026-12-11-at-14.49.06-5-.jpeg"
+      ],
+      "id": "Rav4",
+      "year": 2018
     }
   ]
 }
