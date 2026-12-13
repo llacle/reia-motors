@@ -1681,6 +1681,29 @@
       ],
       "id": "0002",
       "year": 2026
+    },
+    {
+      "km": 35000,
+      "body": "Sedan",
+      "trans": "Automatic",
+      "price": 20000,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Chevrolet Aveo LT",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-3-.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.51.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.53.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.51-1-.jpeg"
+      ],
+      "id": "5691",
+      "year": 2019
     }
   ]
 }
