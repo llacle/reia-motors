@@ -1010,29 +1010,6 @@
       "year": 2020
     },
     {
-      "km": 127000,
-      "body": "Sedan",
-      "trans": "Automatic",
-      "price": 19500,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Kia Soluto",
-      "images": [
-        "/uploads/whatsapp-image-2026-09-22-at-22.25.34-5-.jpeg",
-        "/uploads/whatsapp-image-2026-09-22-at-22.25.34-7-.jpeg",
-        "/uploads/whatsapp-image-2026-09-22-at-22.25.34.jpeg",
-        "/uploads/whatsapp-image-2026-09-22-at-22.25.34-2-.jpeg",
-        "/uploads/whatsapp-image-2026-09-22-at-22.25.34-1-.jpeg",
-        "/uploads/whatsapp-image-2026-09-22-at-22.25.34-6-.jpeg",
-        "/uploads/whatsapp-image-2026-09-22-at-22.25.34-8-.jpeg",
-        "/uploads/whatsapp-image-2026-09-22-at-22.25.34-4-.jpeg"
-      ],
-      "id": "4304",
-      "year": 2020
-    },
-    {
       "km": 147000,
       "body": "Hatchback",
       "trans": "Automatic",
