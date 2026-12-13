@@ -918,27 +918,6 @@
       "year": 2007
     },
     {
-      "km": 138000,
-      "body": "Sedan",
-      "trans": "Automatic",
-      "price": 20000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Nissan Altima",
-      "images": [
-        "/uploads/whatsapp-image-2026-11-03-at-18.57.55-7-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-18.57.55-8-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-18.57.55.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-18.57.55-4-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-18.57.55-1-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-18.57.55-6-.jpeg"
-      ],
-      "id": "8616",
-      "year": 2016
-    },
-    {
       "km": 68000,
       "body": "Sedan",
       "trans": "Automatic",
