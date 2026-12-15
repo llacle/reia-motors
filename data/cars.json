@@ -368,29 +368,6 @@
       "year": 2023
     },
     {
-      "km": 8555,
-      "body": "SUV",
-      "trans": "Automatic",
-      "price": 45000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Electric",
-      "title": "BYD YUAN UP EV",
-      "images": [
-        "/uploads/whatsapp-image-2026-07-06-at-13.53.38-4-.jpeg",
-        "/uploads/whatsapp-image-2026-07-06-at-13.53.38-5-.jpeg",
-        "/uploads/whatsapp-image-2026-07-06-at-13.53.38-3-.jpeg",
-        "/uploads/whatsapp-image-2026-07-06-at-13.53.37-1-.jpeg",
-        "/uploads/whatsapp-image-2026-07-06-at-13.53.38-2-.jpeg",
-        "/uploads/whatsapp-image-2026-07-06-at-13.53.37.jpeg",
-        "/uploads/whatsapp-image-2026-07-06-at-13.53.38-6-.jpeg",
-        "/uploads/whatsapp-image-2026-07-06-at-13.53.38.jpeg"
-      ],
-      "id": "6665",
-      "year": 2025
-    },
-    {
       "km": 157000,
       "body": "SUV",
       "trans": "Automatic",
