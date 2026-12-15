@@ -597,29 +597,6 @@
       "year": 2013
     },
     {
-      "km": 150000,
-      "body": "SUV",
-      "trans": "Automatic",
-      "price": 11000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "nissan murano",
-      "images": [
-        "/uploads/whatsapp-image-2026-08-06-at-23.55.48-8-.jpeg",
-        "/uploads/whatsapp-image-2026-08-06-at-23.55.48-2-.jpeg",
-        "/uploads/whatsapp-image-2026-08-06-at-23.55.48-6-.jpeg",
-        "/uploads/whatsapp-image-2026-08-06-at-23.55.48-5-.jpeg",
-        "/uploads/whatsapp-image-2026-08-06-at-23.55.48-3-.jpeg",
-        "/uploads/whatsapp-image-2026-08-06-at-23.55.48-4-.jpeg",
-        "/uploads/whatsapp-image-2026-08-06-at-23.55.48-1-.jpeg",
-        "/uploads/whatsapp-image-2026-08-06-at-23.55.48.jpeg"
-      ],
-      "id": "2034",
-      "year": 2004
-    },
-    {
       "km": 106000,
       "body": "Sedan",
       "trans": "Automatic",
@@ -1010,26 +987,27 @@
       "year": 2020
     },
     {
-      "km": 147000,
-      "body": "Hatchback",
+      "km": 35000,
+      "body": "Sedan",
       "trans": "Automatic",
-      "price": 17500,
+      "price": 20000,
       "featured": false,
       "currency": "AWG",
-      "fuel": "Hybrid",
-      "title": "TOYOTA AQUA GS",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Chevrolet Aveo LT",
       "images": [
-        "/uploads/whatsapp-image-2026-04-16-at-20.59.52.jpeg",
-        "/uploads/whatsapp-image-2026-04-16-at-20.59.53.jpeg",
-        "/uploads/whatsapp-image-2026-04-16-at-20.59.53-2-.jpeg",
-        "/uploads/whatsapp-image-2026-04-16-at-20.59.53-1-.jpeg",
-        "/uploads/whatsapp-image-2026-04-16-at-21.00.00-1-.jpeg",
-        "/uploads/whatsapp-image-2026-04-16-at-20.59.54.jpeg",
-        "/uploads/whatsapp-image-2026-04-16-at-20.59.54-1-.jpeg",
-        "/uploads/whatsapp-image-2026-04-16-at-21.00.00.jpeg"
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-3-.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.51.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.53.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-13-at-14.59.51-1-.jpeg"
       ],
-      "id": "OWNER1",
-      "year": 2015
+      "id": "5691",
+      "year": 2019
     },
     {
       "km": 183000,
@@ -1150,7 +1128,7 @@
       "km": 52000,
       "body": "Hatchback",
       "trans": "Automatic",
-      "price": 37000,
+      "price": 32500,
       "featured": false,
       "currency": "AWG",
       "sold": false,
@@ -1398,29 +1376,6 @@
       ],
       "id": "C2",
       "year": 1964
-    },
-    {
-      "km": 8000,
-      "body": "Truck",
-      "trans": "Automatic",
-      "price": 125000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Dodge Ram Bighorn 1500",
-      "images": [
-        "/uploads/whatsapp-image-2026-11-03-at-19.05.19-5-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-19.05.19-2-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-19.05.19-8-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-19.05.19-1-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-19.05.19-6-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-19.05.19.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-19.05.19-4-.jpeg",
-        "/uploads/whatsapp-image-2026-11-03-at-19.05.19-7-.jpeg"
-      ],
-      "id": "7760",
-      "year": 2026
     },
     {
       "km": 27000,
@@ -1681,29 +1636,6 @@
       ],
       "id": "0002",
       "year": 2026
-    },
-    {
-      "km": 35000,
-      "body": "Sedan",
-      "trans": "Automatic",
-      "price": 20000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Chevrolet Aveo LT",
-      "images": [
-        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-1-.jpeg",
-        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-3-.jpeg",
-        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-2-.jpeg",
-        "/uploads/whatsapp-image-2026-12-13-at-14.59.52.jpeg",
-        "/uploads/whatsapp-image-2026-12-13-at-14.59.51.jpeg",
-        "/uploads/whatsapp-image-2026-12-13-at-14.59.53.jpeg",
-        "/uploads/whatsapp-image-2026-12-13-at-14.59.52-4-.jpeg",
-        "/uploads/whatsapp-image-2026-12-13-at-14.59.51-1-.jpeg"
-      ],
-      "id": "5691",
-      "year": 2019
     }
   ]
 }
