@@ -1613,6 +1613,52 @@
       ],
       "id": "0002",
       "year": 2026
+    },
+    {
+      "km": 186000,
+      "body": "SUV",
+      "trans": "Automatic",
+      "price": 12500,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Ford Explorer Limited",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-9-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-6-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-3-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-8-.jpeg"
+      ],
+      "id": "3213",
+      "year": 2010
+    },
+    {
+      "km": 14000,
+      "body": "SUV",
+      "trans": "Automatic",
+      "price": 65000,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Hyundai Tucson GL",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-5-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-8-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-3-.jpeg"
+      ],
+      "id": "1814",
+      "year": 2026
     }
   ]
 }
