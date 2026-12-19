@@ -93,6 +93,29 @@
       "year": 2025
     },
     {
+      "km": 14000,
+      "body": "SUV",
+      "trans": "Automatic",
+      "price": 65000,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Hyundai Tucson GL",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-5-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-8-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-3-.jpeg"
+      ],
+      "id": "1814",
+      "year": 2026
+    },
+    {
       "km": 63000,
       "body": "SUV",
       "trans": "Automatic",
@@ -572,6 +595,29 @@
       ],
       "id": "Nis3",
       "year": 2013
+    },
+    {
+      "km": 186000,
+      "body": "SUV",
+      "trans": "Automatic",
+      "price": 12500,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Ford Explorer Limited",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-9-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-6-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-3-.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48.jpeg",
+        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-8-.jpeg"
+      ],
+      "id": "3213",
+      "year": 2010
     },
     {
       "km": 106000,
@@ -1378,6 +1424,29 @@
       "year": 2022
     },
     {
+      "km": 84000,
+      "body": "Truck",
+      "trans": "Automatic",
+      "price": 65000,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Diesel",
+      "title": "Isuzu D-Max Double Cab",
+      "images": [
+        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-1-.jpeg",
+        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-2-.jpeg",
+        "/uploads/whatsapp-image-2026-12-16-at-20.44.01.jpeg",
+        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-5-.jpeg",
+        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-4-.jpeg",
+        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-7-.jpeg",
+        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-8-.jpeg",
+        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-3-.jpeg"
+      ],
+      "id": "6584",
+      "year": 2024
+    },
+    {
       "km": 40000,
       "body": "Truck",
       "trans": "Automatic",
@@ -1613,98 +1682,6 @@
       ],
       "id": "0002",
       "year": 2026
-    },
-    {
-      "km": 186000,
-      "body": "SUV",
-      "trans": "Automatic",
-      "price": 12500,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Ford Explorer Limited",
-      "images": [
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-9-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-6-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-7-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-4-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-2-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-3-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-8-.jpeg"
-      ],
-      "id": "3213",
-      "year": 2010
-    },
-    {
-      "km": 14000,
-      "body": "SUV",
-      "trans": "Automatic",
-      "price": 65000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Hyundai Tucson GL",
-      "images": [
-        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-2-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-1-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.18.50.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-4-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-5-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-7-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-8-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.18.50-3-.jpeg"
-      ],
-      "id": "1814",
-      "year": 2026
-    },
-    {
-      "km": 250000,
-      "body": "Sedan",
-      "trans": "Automatic",
-      "price": 11000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Hyundai Accent",
-      "images": [
-        "/uploads/whatsapp-image-2026-12-16-at-20.43.32-2-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.43.32-7-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.43.32-4-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.43.32-3-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.43.32-1-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.43.32.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.43.32-8-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.43.32-5-.jpeg"
-      ],
-      "id": "1411",
-      "year": 2014
-    },
-    {
-      "km": 84000,
-      "body": "Truck",
-      "trans": "Automatic",
-      "price": 65000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Diesel",
-      "title": "Isuzu D-Max Double Cab",
-      "images": [
-        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-1-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-2-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.44.01.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-5-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-4-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-7-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-8-.jpeg",
-        "/uploads/whatsapp-image-2026-12-16-at-20.44.01-3-.jpeg"
-      ],
-      "id": "6584",
-      "year": 2024
     }
   ]
 }
