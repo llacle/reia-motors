@@ -597,29 +597,6 @@
       "year": 2013
     },
     {
-      "km": 186000,
-      "body": "SUV",
-      "trans": "Automatic",
-      "price": 12500,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Ford Explorer Limited",
-      "images": [
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-9-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-6-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-7-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-4-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-2-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-3-.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48.jpeg",
-        "/uploads/whatsapp-image-2026-12-15-at-21.17.48-8-.jpeg"
-      ],
-      "id": "3213",
-      "year": 2010
-    },
-    {
       "km": 106000,
       "body": "Sedan",
       "trans": "Automatic",
@@ -709,29 +686,6 @@
       ],
       "id": "0062",
       "year": 2010
-    },
-    {
-      "km": 171000,
-      "body": "Sedan",
-      "trans": "Automatic",
-      "price": 30000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "lexus IS250",
-      "images": [
-        "/uploads/whatsapp-image-2026-10-18-at-21.43.35.jpeg",
-        "/uploads/whatsapp-image-2026-10-18-at-21.43.35-3-.jpeg",
-        "/uploads/whatsapp-image-2026-10-18-at-21.43.35-1-.jpeg",
-        "/uploads/whatsapp-image-2026-10-18-at-21.43.35-7-.jpeg",
-        "/uploads/whatsapp-image-2026-10-18-at-21.43.35-6-.jpeg",
-        "/uploads/whatsapp-image-2026-10-18-at-21.43.35-5-.jpeg",
-        "/uploads/whatsapp-image-2026-10-18-at-21.43.35-8-.jpeg",
-        "/uploads/whatsapp-image-2026-10-18-at-21.43.35-2-.jpeg"
-      ],
-      "id": "9046",
-      "year": 2014
     },
     {
       "km": 50000,
@@ -1151,7 +1105,7 @@
       "km": 52000,
       "body": "Hatchback",
       "trans": "Automatic",
-      "price": 32500,
+      "price": 30000,
       "featured": false,
       "currency": "AWG",
       "sold": false,
@@ -1238,29 +1192,6 @@
       ],
       "id": "0128",
       "year": 2013
-    },
-    {
-      "km": 96000,
-      "body": "Hatchback",
-      "trans": "Automatic",
-      "price": 15000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Hybrid",
-      "title": "Honda Fit Hybrid RS",
-      "images": [
-        "/uploads/whatsapp-image-2026-10-24-at-18.50.46-1-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.50.46-2-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.50.46.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.50.46-4-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.50.46-5-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.50.46-7-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.50.46-8-.jpeg",
-        "/uploads/whatsapp-image-2026-10-24-at-18.50.46-3-.jpeg"
-      ],
-      "id": "ant1",
-      "year": 2012
     },
     {
       "km": 107000,
@@ -1660,28 +1591,6 @@
       ],
       "id": "JUN2",
       "year": 2024
-    },
-    {
-      "km": 0,
-      "body": "Motorcycle",
-      "trans": "Manual",
-      "price": 9000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Kayo A300",
-      "images": [
-        "/uploads/whatsapp-image-2026-04-30-at-16.03.46.jpeg",
-        "/uploads/whatsapp-image-2026-04-30-at-16.03.46-1-.jpeg",
-        "/uploads/whatsapp-image-2026-04-30-at-16.03.47.jpeg",
-        "/uploads/whatsapp-image-2026-04-30-at-16.03.48.jpeg",
-        "/uploads/whatsapp-image-2026-04-30-at-16.03.49.jpeg",
-        "/uploads/whatsapp-image-2026-04-30-at-16.03.48-1-.jpeg",
-        "/uploads/whatsapp-image-2026-04-30-at-16.03.47-1-.jpeg"
-      ],
-      "id": "0002",
-      "year": 2026
     }
   ]
 }
