@@ -620,29 +620,6 @@
       "year": 2013
     },
     {
-      "km": 106000,
-      "body": "Sedan",
-      "trans": "Automatic",
-      "price": 60000,
-      "featured": false,
-      "currency": "AWG",
-      "sold": false,
-      "fuel": "Gasoline",
-      "title": "Dodge Challenger R/T",
-      "images": [
-        "/uploads/whatsapp-image-2026-11-23-at-19.39.18.jpeg",
-        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-1-.jpeg",
-        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-2-.jpeg",
-        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-3-.jpeg",
-        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-4-.jpeg",
-        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-7-.jpeg",
-        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-8-.jpeg",
-        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-5-.jpeg"
-      ],
-      "id": "0807",
-      "year": 2020
-    },
-    {
       "km": 42000,
       "body": "Sedan",
       "trans": "Automatic",
@@ -664,6 +641,29 @@
       ],
       "id": "a1u1",
       "year": 2025
+    },
+    {
+      "km": 106000,
+      "body": "Sedan",
+      "trans": "Automatic",
+      "price": 60000,
+      "featured": false,
+      "currency": "AWG",
+      "sold": false,
+      "fuel": "Gasoline",
+      "title": "Dodge Challenger R/T",
+      "images": [
+        "/uploads/whatsapp-image-2026-11-23-at-19.39.18.jpeg",
+        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-1-.jpeg",
+        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-2-.jpeg",
+        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-3-.jpeg",
+        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-4-.jpeg",
+        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-7-.jpeg",
+        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-8-.jpeg",
+        "/uploads/whatsapp-image-2026-11-23-at-19.39.18-5-.jpeg"
+      ],
+      "id": "0807",
+      "year": 2020
     },
     {
       "km": 55000,
